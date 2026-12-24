@@ -342,7 +342,9 @@
             const subtitle = document.getElementById("subtitle");
             let opened = false;
             bells.loop = true;
-            bells.play();
+             setTimeout(() => {
+                    bells.play();
+                }, 100);
             function confettiBurst() {
                 const colors = ["#ff5d68", "#ffd166", "#45c486", "#7cc7ff", "#fff4d6", "#c69bff"];
                 for (let i = 0; i < 95; i++) {
